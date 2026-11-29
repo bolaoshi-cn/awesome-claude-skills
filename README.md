@@ -192,6 +192,7 @@ Skills are not MCP servers and not tools. MCP defines how an agent connects to e
 
 ### Productivity & Organization
 
+- [bo-Knowledge-Base](https://github.com/bolaoshi-cn/bo-Knowledge-Base) - Bilingual (EN+中文) AI knowledge base architect and read-only health auditor: diagnoses 5 information-flow signals across 0+8 archetypes, enforces Mode A supersede vs Mode B coexist writeback to prevent context pollution, and generates a zero-dependency local HTML health report. *By [@bolaoshi-cn](https://github.com/bolaoshi-cn)*
 - [File Organizer](./file-organizer/) - Intelligently organizes files and folders by understanding context, finding duplicates, and suggesting better organizational structures.
 - [Invoice Organizer](./invoice-organizer/) - Automatically organizes invoices and receipts for tax preparation by reading files, extracting information, and renaming consistently.
 - [kaizen](https://github.com/NeoLabHQ/context-engineering-kit/tree/master/plugins/kaizen/skills/kaizen) - Applies continuous improvement methodology with multiple analytical approaches, based on Japanese Kaizen philosophy and Lean methodology.
